@@ -12,6 +12,7 @@ Proyecto final de **Programación Orientada a Objetos — UTS**.
 | Documento de características generales | [`docs/CARACTERISTICAS_GENERALES.md`](docs/CARACTERISTICAS_GENERALES.md) |
 | Base de datos (script) | [`sql/inventario_db_sqlite.sql`](sql/inventario_db_sqlite.sql) |
 | Diagrama entidad-relación | [`docs/diagrama_ER.png`](docs/diagrama_ER.png) |
+| Presentación (diapositivas) | [`docs/Presentacion_Gestor_Inventario.pptx`](docs/Presentacion_Gestor_Inventario.pptx) |
 
 ## ✨ Funcionalidades
 
@@ -98,6 +99,7 @@ ProyectoPooUTS/
 ├── sql/inventario_db_sqlite.sql           ← script de la base de datos
 ├── docs/
 │   ├── CARACTERISTICAS_GENERALES.md       ← documento de características generales
+│   ├── Presentacion_Gestor_Inventario.pptx ← diapositivas de la exposición
 │   └── diagrama_ER.png                    ← diagrama entidad-relación
 ├── src/
 │   ├── db.properties                      ← ruta del archivo de base de datos
@@ -150,4 +152,5 @@ Seguridad: contraseñas con `SHA-256(sal + contraseña)`; permisos validados en 
 
 ## 👥 Autores
 - Juan Diego Quintero
+- Lizeth Tatiana Mancilla Picón
 - Amed Felipe Pinzón
